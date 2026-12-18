@@ -1,36 +1,53 @@
 # Hi, I'm Alexandre
 
-Senior Cloud & Platform Engineer with 15+ years in systems and network
-infrastructure. Today I build and run cloud foundations on Azure, GCP,
-S3NS and Scaleway, almost entirely in Terraform: my reusable modules cut
-environment provisioning from half a day to under 30 minutes.
-Next step: Kubernetes and GitOps, learned hands-on in my homelab.
+Senior Systems, Network & Cloud Engineer with 15+ years in infrastructure:
+network technician, MSP sysadmin, IT operations manager, and today the
+infrastructure and cloud expert for an industrial group. I run Linux and
+Windows systems, hybrid networks, and Azure and GCP foundations built in
+Terraform. Kubernetes is in progress, learned in public in my
+[homelab](https://github.com/alexandreachard/k3s-gitops-homelab).
 
 ## At work
-- **Landing Zones (Azure, GCP):** in Terraform, for up to 10 subsidiaries:
-  management groups, subscriptions, IAM roles, managed identities, VNets/VPCs
+
+- **Landing Zones:** Azure management groups, subscriptions and policies for ~10
+  subsidiaries; GCP landing zone built with Fabric FAST for 10+ subsidiaries
+- **Sovereign cloud:** France Data Boundary by S3NS folders hosting subsidiaries'
+  sovereign workloads, with constraints enforced through organization policies
+- **Generative AI on Azure:** turned a vendor's manual PoC into reusable Terraform
+  modules and GitHub Actions pipelines (half a day to under 30 minutes per environment):
+  Container Apps, Azure OpenAI, AI Search, managed identities, Private Endpoints.
+  5 production and 10+ development environments
 - **Reusable Terraform modules:** Container Apps & Environments, App Service Plans,
   VNets/subnets, Private Endpoints, Private DNS Zones, VMs, GCP MIGs behind load
-  balancers.
-- **Generative AI platforms on Azure:** Container Apps, Azure OpenAI, AI Search,
-  Private Endpoints. 5 production and 10+ development environments.
+  balancers
+- **Private AI coding platform on Scaleway, in production:** Open WebUI, LiteLLM with
+  SSO, PostgreSQL, ChromaDB (Docker stack), Nginx, backups
+- **Linux:** standardized baseline across 30+ AlmaLinux and Debian servers: templates,
+  key-only SSH, Ansible OS-update playbooks in production
+- **Networking & security:** IPsec site-to-site VPNs (including AWS for SAP RISE),
+  Nginx reverse proxies, firewalls, NSGs, Private Link; internet exposure of 95
+  applications cut across on-premises, Azure and GCP with IP restrictions and WAF
+  rules (ModSecurity + OWASP CRS, Cloud Armor)
 - **CI/CD:** GitHub Actions for Terraform validate/plan/apply and container image delivery
-- **Sovereign cloud:** S3NS (GCP-based), with local controls enforced through
-  organization policies
-- **Private AI PoC on Scaleway:** self-hosted coding assistant for developers,
-  with guardrails: Open WebUI, LiteLLM, PostgreSQL, ChromaDB (Docker stack)
-- **Networking:** IPsec site-to-site VPN, firewalls, NSGs, Cloud Armor WAF,
-  private connectivity through Private Link
 - **Run:** Azure Monitor, GCP Cloud Logging, Level 3 escalation for
   infrastructure and network incidents
 
-## Next certifications
-- AZ-104 (Dec 2026), then AZ-305
-- Kubernetes certifications path: CKA next
+## Homelab
+
+[k3s-gitops-homelab](https://github.com/alexandreachard/k3s-gitops-homelab): a 3-node
+K3s cluster managed from Git with Flux, Kustomize, SOPS/Age, kube-vip, Traefik,
+cert-manager, Cloudflare Tunnel, kube-prometheus-stack and Renovate.
 
 ## Certified
-- [HashiCorp Certified: Terraform Associate (004)](https://www.credly.com/badges/1dbab340-eefc-4530-9d90-fcb0d812a049/public_url), Oct 2026
+
+- [Microsoft Certified: Azure Administrator Associate (AZ-104)], Dec 2026
+- [HashiCorp Certified: Terraform Associate (004)], Oct 2026
+
+## Next certifications
+
+- Kubernetes path: CKA next
 
 ## Stack
-**Daily:** Terraform · Azure · GCP · S3NS · Scaleway · GitHub Actions · Docker · Linux · Bash · PowerShell · Git
-**Homelab:** Kubernetes (K3s) · Flux · Helm · Kustomize
+
+**Daily:** Terraform · Azure · GCP · S3NS · Scaleway · Linux · Ansible · Nginx · GitHub Actions · Docker · Bash · PowerShell · Git
+**Homelab:** Kubernetes (K3s) · Flux · Helm · Kustomize · SOPS · kube-vip
