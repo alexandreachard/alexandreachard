@@ -17,6 +17,6 @@ Currently building a 3-node K3s homelab managed with Flux: see [k3s-gitops-homel
 
 ## Stack
 
-**Work:** Terraform · Azure · Entra ID · GCP · S3NS · Scaleway · Linux · Windows · Nginx · GitHub Actions · Docker · Bash · PowerShell · Git
+**Work:** Terraform · Azure · Entra ID · GCP · S3NS · Scaleway · Linux · Windows · Nginx · GitHub Actions · Docker · Bash · PowerShell · Git  
 **Homelab:** Kubernetes (K3s) · Flux · Helm · Kustomize · SOPS · kube-vip · Traefik
 
