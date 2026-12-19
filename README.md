@@ -1,53 +1,52 @@
 # Hi, I'm Alexandre
 
-Senior Systems, Network & Cloud Engineer with 15+ years in infrastructure:
-network technician, MSP sysadmin, IT operations manager, and today the
-infrastructure and cloud expert for an industrial group. I run Linux and
-Windows systems, hybrid networks, and Azure and GCP foundations built in
-Terraform. Kubernetes is in progress, learned in public in my
-[homelab](https://github.com/alexandreachard/k3s-gitops-homelab).
+Senior systems, network and cloud engineer with 15+ years in infrastructure: network
+technician, IT operations manager, and today the infrastructure and cloud expert for an
+industrial group. I own the group's Azure and GCP foundations, from design to run. On the side, I run a Kubernetes homelab managed from Git:
+[k3s-gitops-homelab](https://github.com/alexandreachard/k3s-gitops-homelab).
 
-## At work
+## At work (2023 to today)
 
-- **Landing Zones:** Azure management groups, subscriptions and policies for ~10
-  subsidiaries; GCP landing zone built with Fabric FAST for 10+ subsidiaries
-- **Sovereign cloud:** France Data Boundary by S3NS folders hosting subsidiaries'
-  sovereign workloads, with constraints enforced through organization policies
-- **Generative AI on Azure:** turned a vendor's manual PoC into reusable Terraform
-  modules and GitHub Actions pipelines (half a day to under 30 minutes per environment):
-  Container Apps, Azure OpenAI, AI Search, managed identities, Private Endpoints.
-  5 production and 10+ development environments
-- **Reusable Terraform modules:** Container Apps & Environments, App Service Plans,
-  VNets/subnets, Private Endpoints, Private DNS Zones, VMs, GCP MIGs behind load
-  balancers
-- **Private AI coding platform on Scaleway, in production:** Open WebUI, LiteLLM with
-  SSO, PostgreSQL, ChromaDB (Docker stack), Nginx, backups
-- **Linux:** standardized baseline across 30+ AlmaLinux and Debian servers: templates,
-  key-only SSH, Ansible OS-update playbooks in production
-- **Networking & security:** IPsec site-to-site VPNs (including AWS for SAP RISE),
-  Nginx reverse proxies, firewalls, NSGs, Private Link; internet exposure of 95
-  applications cut across on-premises, Azure and GCP with IP restrictions and WAF
-  rules (ModSecurity + OWASP CRS, Cloud Armor)
-- **CI/CD:** GitHub Actions for Terraform validate/plan/apply and container image delivery
-- **Run:** Azure Monitor, GCP Cloud Logging, Level 3 escalation for
-  infrastructure and network incidents
+- **Generative AI on Azure:** turned a vendor's manual proof of concept into Terraform
+  modules and GitHub Actions pipelines. An environment now deploys in under 30 minutes
+  instead of half a day. It runs RAG workloads for 5 subsidiaries in DEV, QAL and PROD.
+  The vendor owns the app; I own the infrastructure and governance.
+- **Azure landing zone:** management group, subscription and policy hierarchy,
+  with 5 subsidiaries and 10+ projects onboarded
+- **GCP landing zone:** built with Fabric FAST in 2023: governance, IAM, hub-and-spoke
+  networking, and a Local Controls by S3NS folder for 5 subsidiaries
+- **Private AI coding platform on Scaleway:** from scope to production with Terraform,
+  Nginx, LiteLLM with SSO, and backups
+- **Linux:** standard, hardened baseline (templates, key-only SSH) on ~30 AlmaLinux
+  and Debian servers, out of 150+ Linux and Windows servers
+- **Network and security:** site-to-site IPsec VPNs to 90+ subsidiaries, a rationalized
+  Nginx reverse proxy layer, and the internet exposure of 95 applications cut across
+  on-premises, Azure and GCP with IP restrictions and WAF rules. ModSecurity (OWASP CRS)
+  rollout in progress.
+- **Run:** final Level 3 escalation point for critical infrastructure and network incidents
+
+## Before that
+
+- **IT operations manager (2018-2023):** 150 users, 2 sites, 300+ servers, a team of 6.
+  Led the IT side of an office move with two new server rooms, and replaced a failing
+  tape backup with Data Domain.
+- Earlier: MSP system and network administrator, infrastructure support, network technician
 
 ## Homelab
 
-[k3s-gitops-homelab](https://github.com/alexandreachard/k3s-gitops-homelab): a 3-node
-K3s cluster managed from Git with Flux, Kustomize, SOPS/Age, kube-vip, Traefik,
-cert-manager, Cloudflare Tunnel, kube-prometheus-stack and Renovate.
+[k3s-gitops-homelab](https://github.com/alexandreachard/k3s-gitops-homelab), since
+September 2026: a 3-node K3s cluster managed from Git with Flux and Kustomize, secrets in
+SOPS/Age, kube-vip, Traefik, cert-manager, Cloudflare Tunnel, kube-prometheus-stack and
+Renovate. Design, known gaps and tests are documented in the repo.
 
-## Certified
+## Certifications
 
-- [Microsoft Certified: Azure Administrator Associate (AZ-104)], Dec 2026
-- [HashiCorp Certified: Terraform Associate (004)], Oct 2026
-
-## Next certifications
-
-- Kubernetes path: CKA next
+- Microsoft Certified: Azure Administrator Associate (AZ-104), Dec 2026
+- HashiCorp Certified: Terraform Associate (004), Oct 2026
+- Next: CKA
 
 ## Stack
 
-**Daily:** Terraform · Azure · GCP · S3NS · Scaleway · Linux · Ansible · Nginx · GitHub Actions · Docker · Bash · PowerShell · Git
-**Homelab:** Kubernetes (K3s) · Flux · Helm · Kustomize · SOPS · kube-vip
+**Work:** Terraform · Azure · Entra ID · GCP · S3NS · Scaleway · Linux · Windows · Nginx · GitHub Actions · Docker · Bash · PowerShell · Git
+**Homelab:** Kubernetes (K3s) · Flux · Helm · Kustomize · SOPS · kube-vip · Traefik
+
